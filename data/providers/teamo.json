@@ -3,8 +3,8 @@
   "name": "teamo",
   "website": "https://teamorouter.cn/?i=cedb848aa4",
   "currency": "USD",
-  "updated_at": "2026-12-02",
-  "updated_at_time": "2026-12-02T05:33:00+08:00",
+  "updated_at": "2026-12-03",
+  "updated_at_time": "2026-12-03T01:35:03+08:00",
   "source_url": "https://teamorouter.cn/zh#pricing",
   "auto_sync": {
     "enabled": true,
@@ -61,9 +61,9 @@
     },
     {
       "model": "deepseek-v4-pro",
-      "input": 0.5623,
-      "output": 1.687,
-      "cached_input": 0.0187
+      "input": 0.5676,
+      "output": 1.7028,
+      "cached_input": 0.0189
     },
     {
       "model": "deepseek-v4-flash",
