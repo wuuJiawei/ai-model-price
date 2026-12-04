@@ -3,7 +3,7 @@
   "name": "APIPlus",
   "website": "https://www.aiapisplus.com/register?aff=hftz",
   "currency": "CNY",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "source_url": "https://www.aiapisplus.com/pricing",
   "models": [
     {
@@ -97,5 +97,5 @@
     "enabled": true,
     "interval": "hourly"
   },
-  "updated_at_time": "2026-12-04T18:20:43+08:00"
+  "updated_at_time": "2026-12-05T03:15:25+08:00"
 }
