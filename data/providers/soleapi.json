@@ -78,23 +78,23 @@
     },
     {
       "model": "claude-opus-4-7",
-      "input": 2.5,
-      "output": 12.5,
-      "cached_input": 0.25,
+      "input": 7.5,
+      "output": 37.5,
+      "cached_input": 0.75,
       "note": "自动采集 · SoleAPI 模型页"
     },
     {
       "model": "claude-opus-4-6",
-      "input": 2.5,
-      "output": 12.5,
-      "cached_input": 0.25,
+      "input": 7.5,
+      "output": 37.5,
+      "cached_input": 0.75,
       "note": "自动采集 · SoleAPI 模型页"
     },
     {
       "model": "claude-sonnet-4-6",
-      "input": 1.5,
-      "output": 7.5,
-      "cached_input": 0.15,
+      "input": 4.5,
+      "output": 22.5,
+      "cached_input": 0.45,
       "note": "自动采集 · SoleAPI 模型页"
     },
     {
@@ -106,16 +106,16 @@
     },
     {
       "model": "deepseek-v4-flash",
-      "input": 0.6,
-      "output": 2.4,
-      "cached_input": 0.012,
+      "input": 1.2,
+      "output": 4.8,
+      "cached_input": 0.024,
       "note": "自动采集 · SoleAPI 模型页"
     },
     {
       "model": "deepseek-v4-pro",
-      "input": 2.7,
-      "output": 8.1,
-      "cached_input": 0.09,
+      "input": 5.4,
+      "output": 16.2,
+      "cached_input": 0.18,
       "note": "自动采集 · SoleAPI 模型页"
     }
   ],
@@ -123,5 +123,5 @@
     "enabled": true,
     "interval": "hourly"
   },
-  "updated_at_time": "2026-12-07T03:22:48+08:00"
+  "updated_at_time": "2026-12-07T09:20:26+08:00"
 }
