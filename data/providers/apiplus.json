@@ -39,6 +39,20 @@
       "note": "自动采集 · super_c"
     },
     {
+      "model": "claude-fable-5-1",
+      "input": 18,
+      "output": 90,
+      "cached_input": 0.45,
+      "note": "自动采集 · ccmax-tj"
+    },
+    {
+      "model": "claude-fable-5",
+      "input": 18,
+      "output": 90,
+      "cached_input": 1.8,
+      "note": "自动采集 · ccmax-tj"
+    },
+    {
       "model": "claude-sonnet-5",
       "input": 1,
       "output": 5,
@@ -83,5 +97,5 @@
     "enabled": true,
     "interval": "hourly"
   },
-  "updated_at_time": "2026-12-18T08:48:58+08:00"
+  "updated_at_time": "2026-12-18T14:45:55+08:00"
 }
