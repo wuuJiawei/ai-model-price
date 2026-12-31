@@ -3,7 +3,7 @@
   "name": "9527CODE",
   "website": "https://9527.codes/",
   "currency": "USD",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "source_url": "https://9527.codes/pricing",
   "models": [
     {
@@ -109,5 +109,5 @@
     "enabled": true,
     "interval": "hourly"
   },
-  "updated_at_time": "2026-12-31T23:28:08+08:00"
+  "updated_at_time": "2027-01-01T05:57:31+08:00"
 }
