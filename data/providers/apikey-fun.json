@@ -3,7 +3,7 @@
   "name": "APIKEY.FUN",
   "website": "https://apikey.fun/register?aff=CCSwitch",
   "currency": "CNY",
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "source_url": "https://apikey.fun/pricing",
   "models": [
     {
@@ -105,5 +105,5 @@
     "enabled": true,
     "interval": "hourly"
   },
-  "updated_at_time": "2027-01-01T19:26:59+08:00"
+  "updated_at_time": "2027-01-02T04:03:54+08:00"
 }
